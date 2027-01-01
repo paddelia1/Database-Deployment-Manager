@@ -133,8 +133,9 @@ Database Deployment Manager is my own design, built with AI as an assistant.
 - **What AI did:** Claude is my main tool: several of its models, Claude Code,
   and the Claude app set up with my own preferences and skills. It helped write
   every version, from 1.0.0 on, and AI wrote the bulk of the code under my
-  direction. Gemini, ChatGPT, Kiro and Perplexity have a smaller role, for
-  research and cross-checks.
+  direction. I also use Copilot in VS Code, switching models to suit the task.
+  Gemini, ChatGPT, Kiro and Perplexity have a smaller role, for research and
+  cross-checks.
 - **How it was checked:** I review the code for correctness and have AI change
   it when I want a different pattern or approach. I deployed to a Microsoft
   Fabric warehouse I created for testing, and tested pulling the code to deploy
