@@ -122,6 +122,22 @@ Modules/Platforms/MSSQL/                        SQL Server deployment engine
 docs/                                           usage guide (and screenshots)
 ```
 
+## How it's made
+
+Database Deployment Manager is my own design, built with AI as an assistant.
+
+- **What I did:** I wanted repeatable database deployments for small teams that
+  have no CI/CD pipeline. Every script is reviewed before it runs, source files
+  are never edited, and one failed script does not stop the rest. I own the
+  design, the flow and the business logic.
+- **What AI did:** Claude helped write every version, from 1.0.0 on. AI wrote
+  the bulk of the code under my direction. I also use Gemini, ChatGPT, Kiro and
+  Perplexity for research and cross-checks.
+- **How it was checked:** I review the code for correctness and have AI change
+  it when I want a different pattern or approach. I deployed to a Microsoft
+  Fabric warehouse I created for testing, and tested pulling the code to deploy
+  from an S3 bucket. Azure SQL is not yet tested.
+
 ## Contributing
 
 Issues and pull requests are welcome. Please keep example values generic and do
