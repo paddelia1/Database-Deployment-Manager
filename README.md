@@ -130,9 +130,11 @@ Database Deployment Manager is my own design, built with AI as an assistant.
   have no CI/CD pipeline. Every script is reviewed before it runs, source files
   are never edited, and one failed script does not stop the rest. I own the
   design, the flow and the business logic.
-- **What AI did:** Claude helped write every version, from 1.0.0 on. AI wrote
-  the bulk of the code under my direction. I also use Gemini, ChatGPT, Kiro and
-  Perplexity for research and cross-checks.
+- **What AI did:** Claude is my main tool: several of its models, Claude Code,
+  and the Claude app set up with my own preferences and skills. It helped write
+  every version, from 1.0.0 on, and AI wrote the bulk of the code under my
+  direction. Gemini, ChatGPT, Kiro and Perplexity have a smaller role, for
+  research and cross-checks.
 - **How it was checked:** I review the code for correctness and have AI change
   it when I want a different pattern or approach. I deployed to a Microsoft
   Fabric warehouse I created for testing, and tested pulling the code to deploy
